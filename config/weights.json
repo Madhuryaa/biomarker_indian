@@ -1,0 +1,19 @@
+{
+  "effect_weight": {
+    "increase_expression": 1.0,
+    "decrease_expression": 1.0,
+    "alter_expression": 0.8,
+    "decrease_activity": 1.0,
+    "alter_drug_bioavailability": 0.9
+  },
+  "evidence_weight": {
+    "Comparative Toxicogenomics Database": 1.0,
+    "GEO": 0.9,
+    "Literature Review": 0.7
+  },
+  "omics_weight": {
+    "biochemical_assay": 1.0,
+    "transcriptomics": 0.8,
+    "toxicogenomics": 0.85
+  }
+}

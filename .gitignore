@@ -1,0 +1,30 @@
+.conda
+venv/
+annovar.latest/
+dbNSFP4.8a/
+Strawberry Perl (64-bit)/
+dbNSFP4.8a.zip
+data
+alphafold structures
+
+# Python
+venv/
+.conda/
+__pycache__/
+*.pyc
+
+# Bioinformatics databases
+annovar.latest/
+dbNSFP4.8a/
+alphafold_structures/
+
+# Outputs
+data/
+results/
+figures/
+
+# VS Code
+.vscode/
+
+# Archives
+*.zip

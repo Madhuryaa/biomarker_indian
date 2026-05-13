@@ -1,0 +1,6 @@
+# Python packages required for PGx biomarker pipeline
+
+pandas
+numpy
+scipy
+statsmodels
